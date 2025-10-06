@@ -3,7 +3,6 @@ import { VideoGame } from './model';
 
 @Injectable()
 export class AppService {
-
   private games: VideoGame[] = [
   {
     "name": "The Legend of Zelda: Breath of the Wild",
@@ -62,5 +61,9 @@ export class AppService {
 
   getGames(){
     return this.games
+  }
+
+  addGames(game : VideoGame){
+    this.games.push(game)
   }
 }
