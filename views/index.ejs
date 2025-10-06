@@ -3,9 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><%= message %></title>
+  <title>asd</title>
 </head>
 <body>
-  <h1><%= message %></h1>
+  <table>
+    <thead>
+      <th>Name</th>
+      <th>Price</th>
+      <th>Rateing</th>
+    </thead>
+    <tbody>
+      <% for(const game of games){ %>
+        <tr>
+          <td><%= game.name %></td>
+          <td>$<%= game.price %></td>
+          <td><%= game.rating %></td>
+        </tr>
+      <% } %>
+    </tbody>
+  </table>
+  
 </body>
 </html>
